@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #0f172a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, rgba(6, 182, 212, 0.12), transparent 20%),
+    radial-gradient(circle at bottom right, rgba(16, 185, 129, 0.14), transparent 18%),
+    #0f172a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(6, 182, 212, 0.22);
+  color: #ffffff;
+}
+
+.section-card {
+  @apply rounded-3xl border border-white/10 bg-glass backdrop-blur-xl shadow-glow;
+}
+
+.glow-border {
+  box-shadow: 0 0 0 1px rgba(6, 182, 212, 0.08), 0 20px 60px rgba(0, 0, 0, 0.35);
+}
